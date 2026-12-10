@@ -7,8 +7,7 @@ Ce dépôt regroupe mes travaux pratiques Flutter exécutés dans *Microsoft Edg
 ## 1. Todo Login (todo_login.dart)
 * *Fichier* : todo_login.dart
 
-### Code Dart
-dart
+
 
 
 
@@ -24,8 +23,7 @@ dart
 ## 2. Movie1 (movie1.dart)
 * *Fichier* : movie1.dart
 
-### Code Dart
-dart
+
 
 
 
@@ -37,8 +35,6 @@ dart
 ## 3. Routage (main.dart & routage/)
 * *Fichiers* : main.dart, dossier routage/
 
-### Code Dart
-dart
 
 
 
@@ -51,8 +47,7 @@ dart
 ## 4. Routage Named (main2.dart & routagenamed/)
 * *Fichiers* : main2.dart, dossier routagenamed/
 
-### Code Dart
-dart
+
 
 
 
