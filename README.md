@@ -4,9 +4,8 @@ Ce dépôt regroupe mes travaux pratiques Flutter exécutés dans *Microsoft Edg
 
 ---
 
-## 1. Todo Login (todo_login.dart)
-* *Fichier* : todo_login.dart
-
+## 1. Todo Login
+* *Fichier* : [todo_login.dart](todo_login.dart)
 
 
 
@@ -20,9 +19,8 @@ Ce dépôt regroupe mes travaux pratiques Flutter exécutés dans *Microsoft Edg
 
 ---
 
-## 2. Movie1 (movie1.dart)
-* *Fichier* : movie1.dart
-
+## 2. Movie1
+* *Fichier* : [movie1.dart](movie1.dart)
 
 
 
@@ -32,8 +30,8 @@ Ce dépôt regroupe mes travaux pratiques Flutter exécutés dans *Microsoft Edg
 
 ---
 
-## 3. Routage (main.dart & routage/)
-* *Fichiers* : main.dart, dossier routage/
+## 3. Routage
+* *Fichiers* : [main.dart](main.dart), dossier [routage/](routage)
 
 
 
@@ -44,10 +42,8 @@ Ce dépôt regroupe mes travaux pratiques Flutter exécutés dans *Microsoft Edg
 
 ---
 
-## 4. Routage Named (main2.dart & routagenamed/)
-* *Fichiers* : main2.dart, dossier routagenamed/
-
-
+## 4. Routage Named
+* *Fichiers* : [main2.dart](main2.dart), dossier [routagenamed/](routagenamed)
 
 
 
